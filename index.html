@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FoodoraHub</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <nav>
+    <div class="nav-container">
+      <h1>FoodoraHub</h1>
+      <ul>
+        <li><a href="#" onclick="showHome()">Home</a></li>
+        <li><a href="#" onclick="showFood('Food')">Food</a></li>
+        <li><a href="#" onclick="showFood('Beverage')">Beverages</a></li>
+        <li><a href="#" onclick="showCart()">Cart</a></li>
+        <li id="auth-links">
+          <a href="#" onclick="showLogin()">Login</a> | <a href="#" onclick="showRegister()">Register</a>
+        </li>
+        <li id="user-info" style="display:none;">
+          <span id="user-name"></span> | <a href="#" onclick="logout()">Logout</a>
+        </li
